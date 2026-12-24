@@ -1,7 +1,7 @@
 class Dev < Formula
   desc "Manage tmux sessions, Git worktrees and a local agent dashboard"
   homepage "https://github.com/trogers1/homebrew-tap"
-  version "0.5.2"
+  version "0.5.3"
   license "MIT"
 
   depends_on "fzf"
@@ -10,14 +10,14 @@ class Dev < Formula
 
   on_macos do
     depends_on arch: :arm64
-    url "https://github.com/trogers1/homebrew-tap/releases/download/dev-v0.5.2/dev_darwin_arm64.tar.gz"
-    sha256 "b7e85fa4b6c138b60c00badd5c19d782cc5ff4bbc3162369a0d0bc4bb562d2bb"
+    url "https://github.com/trogers1/homebrew-tap/releases/download/dev-v0.5.3/dev_darwin_arm64.tar.gz"
+    sha256 "0020824d8f9171dddc39542e1ad89b9d858856e2c7390e908c4c10a3d844ebab"
   end
 
   on_linux do
     depends_on arch: :x86_64
-    url "https://github.com/trogers1/homebrew-tap/releases/download/dev-v0.5.2/dev_linux_amd64.tar.gz"
-    sha256 "3a9dd41a681c05f5a696af97ebde07497970b852e670bc9425cda4810ddbc8cb"
+    url "https://github.com/trogers1/homebrew-tap/releases/download/dev-v0.5.3/dev_linux_amd64.tar.gz"
+    sha256 "e4a38adec8aabc08ddd40c13d4cfc6d6f29f2073b79ce503df36120f949ebf1c"
   end
 
   def install
